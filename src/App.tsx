@@ -1,10 +1,13 @@
-import './App.css'
+import { ShoppingCart } from './components/ShoppingCart'
 
 function App() {
 
   return (
     <>
-      <h1>React Interview Kit</h1>
+     <main>
+        <h1>Shopping Cart</h1>
+        <ShoppingCart />
+     </main>
     </>
   )
 }

@@ -1,0 +1,89 @@
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+.product-list, .cart-list {
+    list-style: none;
+    padding: 0;
+}
+
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.product-name {
+    font-weight: 500;
+}
+
+.add-btn {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cart-title {
+    margin-top: 30px
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 2fr 40px 40px 40px auto;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.qty-btn {
+    background: #444;
+    color: #fff;
+    border: none;
+    padding: 4px 10px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.quantity {
+    text-align: center;
+    font-weight: bold;
+}
+
+.remove-btn {
+    background: #d37171;
+    color: #fff;
+    border: none;
+    padding: 4px 10px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+ul:last-of-type button:nth-child(2),
+ul:last-of-type button:nth-child(4) {
+    background: #555;
+}
+
+
+ul:last-of-type button:last-child {
+    background: #d3d3d3;
+}
+
+ul:last-of-type button:last-child:hover {
+    background: #c0c0c0;
+}
+
+ul:last-of-type span {
+    text-align: center;
+    font-weight: bold;
+}
